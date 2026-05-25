@@ -14,7 +14,7 @@ Classes:
 ## Technologies Used
 - Python
 - PyTorch
-- Torchtext / NLTK
+- NLTK
 - NumPy
 - Pandas
 - Matplotlib
